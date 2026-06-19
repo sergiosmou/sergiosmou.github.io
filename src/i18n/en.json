@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Professional accounting for your business",
+    "subtitle": "We help small and medium-sized businesses with bookkeeping, tax returns, and financial advisory. Focus on what you do best – we'll handle the numbers.",
+    "cta": "Contact us",
+    "secondary_cta": "Our services"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We offer a complete range of accounting services tailored to your business",
+    "bookkeeping": {
+      "title": "Ongoing Bookkeeping",
+      "description": "We manage your bookkeeping accurately and efficiently so you always have control over your finances."
+    },
+    "annual_reports": {
+      "title": "Annual Reports & Financial Statements",
+      "description": "Professionally prepared financial statements that meet all legal requirements."
+    },
+    "tax": {
+      "title": "Tax Returns",
+      "description": "We help you with income tax returns for both businesses and individuals."
+    },
+    "payroll": {
+      "title": "Payroll Administration",
+      "description": "Complete payroll management including pay slips, tax payments, and employer declarations."
+    },
+    "advisory": {
+      "title": "Financial Advisory",
+      "description": "Strategic advice to optimize your finances and help your business grow."
+    },
+    "startup": {
+      "title": "Business Startup Support",
+      "description": "We guide you through the process of starting a business – from registration to ongoing accounting."
+    }
+  },
+  "about": {
+    "title": "About SGM Redovisning",
+    "description": "With over 15 years of experience in accounting and finance, we help businesses across Sweden. We believe in personal service, transparency, and long-term relationships with our clients.",
+    "experience": "Years of experience",
+    "clients": "Happy clients",
+    "accuracy": "Accuracy"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We look forward to hearing from you. Don't hesitate to reach out with questions or to book a free consultation.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send message",
+    "address": "Located in",
+    "address_value": "Stockholm",
+    "phone_value": "+46 73 75 988 75",
+    "email_value": "sigmaredovisning@gmail.com",
+    "hours": "Office hours",
+    "hours_value": "Mon–Fri: 08:00–17:00"
+  },
+  "footer": {
+    "description": "Professional accounting and bookkeeping for small and medium-sized businesses in Sweden.",
+    "quick_links": "Quick Links",
+    "contact_info": "Contact Information",
+    "rights": "All rights reserved."
+  },
+  "meta": {
+    "title": "SGM Redovisning – Professional Bookkeeping & Accounting",
+    "description": "SGM Redovisning offers professional bookkeeping, tax returns, and financial advisory for small and medium-sized businesses in Sweden."
+  }
+}

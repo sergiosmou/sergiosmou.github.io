@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Hem",
+    "services": "Tjänster",
+    "about": "Om oss",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Professionell redovisning för ditt företag",
+    "subtitle": "Vi hjälper små och medelstora företag med bokföring, deklarationer och ekonomisk rådgivning. Fokusera på det du gör bäst – vi tar hand om siffrorna.",
+    "cta": "Kontakta oss",
+    "secondary_cta": "Våra tjänster"
+  },
+  "services": {
+    "title": "Våra tjänster",
+    "subtitle": "Vi erbjuder ett komplett utbud av redovisningstjänster anpassade för ditt företag",
+    "bookkeeping": {
+      "title": "Löpande bokföring",
+      "description": "Vi sköter din löpande bokföring noggrant och effektivt så att du alltid har kontroll över din ekonomi."
+    },
+    "annual_reports": {
+      "title": "Årsbokslut & Årsredovisning",
+      "description": "Professionellt upprättade bokslut och årsredovisningar som uppfyller alla lagkrav."
+    },
+    "tax": {
+      "title": "Deklarationer",
+      "description": "Vi hjälper dig med inkomstdeklarationer för både företag och privatpersoner."
+    },
+    "payroll": {
+      "title": "Löneadministration",
+      "description": "Komplett lönehantering inklusive lönespecifikationer, skatteinbetalningar och arbetsgivardeklarationer."
+    },
+    "advisory": {
+      "title": "Ekonomisk rådgivning",
+      "description": "Strategisk rådgivning för att optimera din ekonomi och hjälpa ditt företag att växa."
+    },
+    "startup": {
+      "title": "Hjälp vid företagsstart",
+      "description": "Vi guidar dig genom processen att starta företag – från registrering till löpande redovisning."
+    }
+  },
+  "about": {
+    "title": "Om SGM Redovisning",
+    "description": "Med över 15 års erfarenhet inom redovisning och ekonomi hjälper vi företag i hela Sverige. Vi tror på personlig service, transparens och långsiktiga relationer med våra kunder.",
+    "experience": "Års erfarenhet",
+    "clients": "Nöjda kunder",
+    "accuracy": "Noggrannhet"
+  },
+  "contact": {
+    "title": "Kontakta oss",
+    "subtitle": "Vi ser fram emot att höra från dig. Tveka inte att höra av dig med frågor eller för att boka ett kostnadsfritt rådgivningsmöte.",
+    "name": "Namn",
+    "email": "E-post",
+    "phone": "Telefon",
+    "message": "Meddelande",
+    "send": "Skicka meddelande",
+    "address": "Plats",
+    "address_value": "Stockholm",
+    "phone_value": "+46 73 75 988 75",
+    "email_value": "sigmaredovisning@gmail.com",
+    "hours": "Öppettider",
+    "hours_value": "Mån–Fre: 08:00–17:00"
+  },
+  "footer": {
+    "description": "Professionell redovisning och bokföring för små och medelstora företag i Sverige.",
+    "quick_links": "Snabblänkar",
+    "contact_info": "Kontaktinformation",
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "meta": {
+    "title": "SGM Redovisning – Professionell bokföring & redovisning",
+    "description": "SGM Redovisning erbjuder professionell bokföring, deklarationer och ekonomisk rådgivning för små och medelstora företag i Sverige."
+  }
+}
